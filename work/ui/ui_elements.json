@@ -1,0 +1,2100 @@
+{
+ "screen": [
+  480,
+  272
+ ],
+ "windows": [
+  {
+   "id": "dialogue_page",
+   "x": 62,
+   "y": 209,
+   "width": 356,
+   "lines": 3,
+   "note": "text area; 3 lines"
+  },
+  {
+   "id": "choice",
+   "width": 250,
+   "lines": 3,
+   "note": "longest choice"
+  },
+  {
+   "id": "popup",
+   "characters": 74,
+   "note": "confirm box, centred"
+  },
+  {
+   "id": "name_plate",
+   "width": 118,
+   "note": "speaker name"
+  },
+  {
+   "id": "tips_list",
+   "characters": 29,
+   "note": "title in the tips list"
+  }
+ ],
+ "textures": [
+  {
+   "id": "d6fc7d8deb",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Shinki News",
+     "x": 0,
+     "y": 0,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Shinki Data",
+     "x": 0,
+     "y": 15,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Rival Data",
+     "x": 0,
+     "y": 30,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Player Data",
+     "x": 0,
+     "y": 45,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Save",
+     "x": 0,
+     "y": 60,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Leave Home",
+     "x": 0,
+     "y": 75,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "Gear Catalog",
+     "x": 0,
+     "y": 90,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 8,
+     "text": "Battle Card",
+     "x": 0,
+     "y": 105,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "821fc80f85",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Official Battle",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Official Shop",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Premium Shop",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Training",
+     "x": 0,
+     "y": 48,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Buy Parts",
+     "x": 0,
+     "y": 64,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Sell Parts",
+     "x": 0,
+     "y": 80,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "Return Shinki",
+     "x": 0,
+     "y": 96,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 8,
+     "text": "Tutorial",
+     "x": 0,
+     "y": 112,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "2ce6135982",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Edit Gear",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Set Rail Action",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Save Gear Set",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Load Gear Set",
+     "x": 0,
+     "y": 48,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "431367d52a",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Buy Shinki",
+     "x": 0,
+     "y": 0,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Buy Parts",
+     "x": 0,
+     "y": 16,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Sell Parts",
+     "x": 0,
+     "y": 32,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Tutorial",
+     "x": 0,
+     "y": 48,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "How many to sell?",
+     "x": 0,
+     "y": 96,
+     "width": 112,
+     "height": 16,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "07cbc153a4",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Rival Battle",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Wireless Battle",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Friend Card Battle",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "faea7aa1b9",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Map",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Time Limit",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Rules",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Gear Limits",
+     "x": 0,
+     "y": 48,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Damage Level",
+     "x": 0,
+     "y": 64,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Boost Gauge",
+     "x": 0,
+     "y": 80,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "Join Room",
+     "x": 0,
+     "y": 96,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 8,
+     "text": "Create Room",
+     "x": 0,
+     "y": 112,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "2f624a83e1",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Host",
+     "x": 64,
+     "y": 0,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Gear Limits",
+     "x": 64,
+     "y": 16,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Rules",
+     "x": 64,
+     "y": 32,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Map",
+     "x": 64,
+     "y": 48,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Players",
+     "x": 64,
+     "y": 64,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "7547085aa3",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Host",
+     "x": 64,
+     "y": 0,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Gear Limits",
+     "x": 64,
+     "y": 16,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Rules",
+     "x": 64,
+     "y": 32,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Map",
+     "x": 64,
+     "y": 48,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Players",
+     "x": 64,
+     "y": 64,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "",
+     "x": 0,
+     "y": 48,
+     "width": 16,
+     "height": 16,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "f49b92e4f7",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Card List",
+     "x": 16,
+     "y": 1,
+     "width": 96,
+     "height": 14,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Edit Card",
+     "x": 16,
+     "y": 17,
+     "width": 96,
+     "height": 14,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Edit Battle Lines",
+     "x": 16,
+     "y": 33,
+     "width": 96,
+     "height": 14,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "9f125329a2",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Standard Gear",
+     "x": 0,
+     "y": 0,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "DLC Gear",
+     "x": 0,
+     "y": 15,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Weapons",
+     "x": 0,
+     "y": 30,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Armor",
+     "x": 0,
+     "y": 45,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Accessories",
+     "x": 0,
+     "y": 60,
+     "width": 96,
+     "height": 13,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "1217d09107",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Knuckles",
+     "x": 0,
+     "y": 0,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Assault",
+     "x": 0,
+     "y": 16,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "One-Handed",
+     "x": 0,
+     "y": 32,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Spears",
+     "x": 0,
+     "y": 48,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Two-Handed",
+     "x": 0,
+     "y": 64,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Throwing",
+     "x": 0,
+     "y": 80,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "Instrument",
+     "x": 0,
+     "y": 96,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 8,
+     "text": "Guided",
+     "x": 0,
+     "y": 112,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 9,
+     "text": "Head",
+     "x": 64,
+     "y": 0,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 10,
+     "text": "Body",
+     "x": 64,
+     "y": 16,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 11,
+     "text": "Arms",
+     "x": 64,
+     "y": 32,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 12,
+     "text": "Skirt",
+     "x": 64,
+     "y": 48,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 13,
+     "text": "Legs",
+     "x": 64,
+     "y": 64,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 14,
+     "text": "Shoes",
+     "x": 64,
+     "y": 80,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 15,
+     "text": "Shield",
+     "x": 64,
+     "y": 96,
+     "width": 64,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "7458909bfe",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Shinki Comment",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Master Comment",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Play Type :",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Light Guns",
+     "x": 0,
+     "y": 48,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Heavy Guns",
+     "x": 0,
+     "y": 64,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Rear Parts",
+     "x": 0,
+     "y": 80,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "Accessories",
+     "x": 0,
+     "y": 96,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "62af8c94ff",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Records",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Titles",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Gear Catalog",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Friend Cards",
+     "x": 0,
+     "y": 48,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Shinki TV",
+     "x": 0,
+     "y": 80,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "8b1c1903bc",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Records",
+     "x": 16,
+     "y": 0,
+     "width": 64,
+     "height": 14,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Trophies",
+     "x": 16,
+     "y": 14,
+     "width": 64,
+     "height": 14,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Titles",
+     "x": 16,
+     "y": 29,
+     "width": 64,
+     "height": 14,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Yes",
+     "x": 16,
+     "y": 47,
+     "width": 34,
+     "height": 15,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "No",
+     "x": 10,
+     "y": 64,
+     "width": 44,
+     "height": 15,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "",
+     "x": 0,
+     "y": 78,
+     "width": 16,
+     "height": 20,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "",
+     "x": 16,
+     "y": 93,
+     "width": 68,
+     "height": 4,
+     "align": "c"
+    },
+    {
+     "n": 8,
+     "text": "Unread",
+     "x": 16,
+     "y": 80,
+     "width": 34,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 9,
+     "text": "Read",
+     "x": 50,
+     "y": 80,
+     "width": 34,
+     "height": 13,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "ccffd00e85",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Class",
+     "x": 0,
+     "y": 0,
+     "width": 50,
+     "height": 16,
+     "align": "l"
+    },
+    {
+     "n": 2,
+     "text": "Record",
+     "x": 0,
+     "y": 18,
+     "width": 50,
+     "height": 16,
+     "align": "l"
+    },
+    {
+     "n": 3,
+     "text": "Overall",
+     "x": 0,
+     "y": 36,
+     "width": 64,
+     "height": 16,
+     "align": "l"
+    },
+    {
+     "n": 4,
+     "text": "Rate",
+     "x": 0,
+     "y": 72,
+     "width": 38,
+     "height": 14,
+     "align": "l"
+    },
+    {
+     "n": 5,
+     "text": "",
+     "x": 0,
+     "y": 88,
+     "width": 17,
+     "height": 16,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "2f48bba8f5",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Game Options",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Save Data",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Load Data",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Event Log",
+     "x": 0,
+     "y": 48,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Return to Title",
+     "x": 0,
+     "y": 64,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Controls",
+     "x": 0,
+     "y": 80,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "eb3f1907ba",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Battle BGM",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Data Install",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Battle Dialogue",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "30ba1f377b",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "",
+     "x": 44,
+     "y": 66,
+     "width": 8,
+     "height": 26,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Firearm",
+     "x": 0,
+     "y": 65,
+     "width": 46,
+     "height": 13,
+     "align": "l"
+    },
+    {
+     "n": 3,
+     "text": "Optical",
+     "x": 0,
+     "y": 78,
+     "width": 46,
+     "height": 13,
+     "align": "l"
+    },
+    {
+     "n": 4,
+     "text": "Gear Rank",
+     "x": 64,
+     "y": 14,
+     "width": 58,
+     "height": 13,
+     "align": "l"
+    },
+    {
+     "n": 5,
+     "text": "Gear Set",
+     "x": 64,
+     "y": 29,
+     "width": 58,
+     "height": 13,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "729607e6ea",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Gear",
+     "x": 0,
+     "y": 0,
+     "width": 52,
+     "height": 13,
+     "align": "l"
+    },
+    {
+     "n": 2,
+     "text": "Current Rail Action",
+     "x": 0,
+     "y": 14,
+     "width": 106,
+     "height": 13,
+     "align": "l"
+    },
+    {
+     "n": 3,
+     "text": "Gear",
+     "x": 0,
+     "y": 28,
+     "width": 56,
+     "height": 15,
+     "align": "l"
+    },
+    {
+     "n": 4,
+     "text": "Ability",
+     "x": 0,
+     "y": 44,
+     "width": 64,
+     "height": 15,
+     "align": "l"
+    },
+    {
+     "n": 5,
+     "text": "Rail Action",
+     "x": 0,
+     "y": 60,
+     "width": 102,
+     "height": 15,
+     "align": "l"
+    },
+    {
+     "n": 6,
+     "text": "Gear",
+     "x": 13,
+     "y": 76,
+     "width": 47,
+     "height": 12,
+     "align": "l"
+    },
+    {
+     "n": 7,
+     "text": "Ability",
+     "x": 13,
+     "y": 89,
+     "width": 47,
+     "height": 12,
+     "align": "l"
+    },
+    {
+     "n": 8,
+     "text": "Rail Action",
+     "x": 13,
+     "y": 102,
+     "width": 75,
+     "height": 12,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "3fdc9aea87",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Map",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Enemy Behavior",
+     "x": 0,
+     "y": 16,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Ride Ratio",
+     "x": 0,
+     "y": 32,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Weapon Energy",
+     "x": 0,
+     "y": 48,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Ride MAX Type",
+     "x": 0,
+     "y": 64,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Boost Gauge",
+     "x": 0,
+     "y": 80,
+     "width": 128,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "9fa018a537",
+   "width": 64,
+   "height": 64,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "GEAR",
+     "x": 32,
+     "y": 48,
+     "width": 32,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "0889794ba3",
+   "width": 128,
+   "height": 64,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Gear Edit Menu",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 15,
+     "align": "l"
+    },
+    {
+     "n": 2,
+     "text": "",
+     "x": 0,
+     "y": 17,
+     "width": 68,
+     "height": 15,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "0bb7326e51",
+   "width": 128,
+   "height": 64,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "",
+     "x": 54,
+     "y": 0,
+     "width": 6,
+     "height": 33,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Map /",
+     "x": 0,
+     "y": 0,
+     "width": 56,
+     "height": 16,
+     "align": "l"
+    },
+    {
+     "n": 3,
+     "text": "Rules /",
+     "x": 0,
+     "y": 16,
+     "width": 56,
+     "height": 16,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "7bf285ccf0",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Status",
+     "x": 36,
+     "y": 65,
+     "width": 48,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Record",
+     "x": 36,
+     "y": 83,
+     "width": 34,
+     "height": 13,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "",
+     "x": 0,
+     "y": 104,
+     "width": 46,
+     "height": 14,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Check Gear",
+     "x": 0,
+     "y": 105,
+     "width": 44,
+     "height": 11,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "03ff22ba37",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Player Name",
+     "x": 0,
+     "y": 0,
+     "width": 114,
+     "height": 24,
+     "align": "l"
+    },
+    {
+     "n": 2,
+     "text": "Shinki",
+     "x": 0,
+     "y": 24,
+     "width": 64,
+     "height": 24,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "08426a6bc3",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "",
+     "x": 92,
+     "y": 0,
+     "width": 14,
+     "height": 14,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "F Class",
+     "x": 0,
+     "y": 16,
+     "width": 66,
+     "height": 11,
+     "align": "l"
+    },
+    {
+     "n": 3,
+     "text": "Official",
+     "x": 0,
+     "y": 29,
+     "width": 66,
+     "height": 11,
+     "align": "l"
+    },
+    {
+     "n": 4,
+     "text": "Arcade",
+     "x": 0,
+     "y": 42,
+     "width": 66,
+     "height": 11,
+     "align": "l"
+    },
+    {
+     "n": 5,
+     "text": "Valhalla",
+     "x": 0,
+     "y": 55,
+     "width": 66,
+     "height": 11,
+     "align": "l"
+    },
+    {
+     "n": 6,
+     "text": "Result",
+     "x": 0,
+     "y": 67,
+     "width": 52,
+     "height": 15,
+     "align": "l"
+    },
+    {
+     "n": 7,
+     "text": "Result",
+     "x": 0,
+     "y": 83,
+     "width": 52,
+     "height": 13,
+     "align": "l"
+    },
+    {
+     "n": 8,
+     "text": "",
+     "x": 0,
+     "y": 98,
+     "width": 14,
+     "height": 14,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "51d87233eb",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Hair",
+     "x": 96,
+     "y": 0,
+     "width": 24,
+     "height": 24,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Eyes",
+     "x": 96,
+     "y": 24,
+     "width": 24,
+     "height": 24,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Owned",
+     "x": 0,
+     "y": 48,
+     "width": 41,
+     "height": 16,
+     "align": "l"
+    },
+    {
+     "n": 4,
+     "text": "OK",
+     "x": 44,
+     "y": 48,
+     "width": 40,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Name",
+     "x": 90,
+     "y": 47,
+     "width": 38,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "Weapons",
+     "x": 32,
+     "y": 64,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "Armor",
+     "x": 32,
+     "y": 80,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 8,
+     "text": "Shinki Gear",
+     "x": 32,
+     "y": 96,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    },
+    {
+     "n": 9,
+     "text": "Accessories",
+     "x": 32,
+     "y": 112,
+     "width": 96,
+     "height": 16,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "3bc5fc943d",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "CLASS",
+     "x": 0,
+     "y": 0,
+     "width": 120,
+     "height": 40,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "BATTLE",
+     "x": 0,
+     "y": 40,
+     "width": 120,
+     "height": 40,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "bd2dbb8b5e",
+   "width": 128,
+   "height": 128,
+   "style": "neon",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Shinki Center",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Training Floor",
+     "x": 0,
+     "y": 25,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Official Shop",
+     "x": 0,
+     "y": 50,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Premium Shop",
+     "x": 0,
+     "y": 75,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "94b5c47342",
+   "width": 128,
+   "height": 128,
+   "style": "neon",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Park",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Hilltop",
+     "x": 0,
+     "y": 25,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "Downtown",
+     "x": 0,
+     "y": 50,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Back Alley",
+     "x": 0,
+     "y": 75,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Street",
+     "x": 0,
+     "y": 100,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "10f4ed6a82",
+   "width": 128,
+   "height": 128,
+   "style": "neon",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Building",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "38fd97ab60",
+   "width": 128,
+   "height": 128,
+   "style": "neon",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Home",
+     "x": 0,
+     "y": 0,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Arcade",
+     "x": 0,
+     "y": 25,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "F Battle Arena",
+     "x": 0,
+     "y": 50,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "Junk Shop",
+     "x": 0,
+     "y": 75,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "Club Valhalla",
+     "x": 0,
+     "y": 100,
+     "width": 128,
+     "height": 25,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "1738f33608",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Wireless Record",
+     "x": 20,
+     "y": 100,
+     "width": 62,
+     "height": 17,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "2dd6dbd218",
+   "width": 128,
+   "height": 128,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": " ",
+     "x": 10,
+     "y": 102,
+     "width": 22,
+     "height": 14,
+     "align": "l"
+    }
+   ]
+  },
+  {
+   "id": "684648494a",
+   "width": 512,
+   "height": 512,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "The year is 2036.",
+     "x": 0,
+     "y": 0,
+     "width": 512,
+     "height": 32,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "There was no World War III and no alien invasion,",
+     "x": 0,
+     "y": 32,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 3,
+     "text": "just an ordinary future that grew out of our present.",
+     "x": 0,
+     "y": 51,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 4,
+     "text": "In this world, robots are a part of daily life,",
+     "x": 0,
+     "y": 71,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 5,
+     "text": "at work in every kind of setting.",
+     "x": 0,
+     "y": 90,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 6,
+     "text": "",
+     "x": 0,
+     "y": 109,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 7,
+     "text": "Shinki: robot figures standing 15 cm tall.",
+     "x": 0,
+     "y": 128,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 8,
+     "text": "With hearts and feelings, they are the ones closest to people.",
+     "x": 0,
+     "y": 147,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 9,
+     "text": "Fitted with all kinds of tools and devices,",
+     "x": 0,
+     "y": 167,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 10,
+     "text": "they are partners who support their owners.",
+     "x": 0,
+     "y": 186,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 11,
+     "text": "",
+     "x": 0,
+     "y": 205,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 12,
+     "text": "People armed their Shinki with weapons and armor",
+     "x": 0,
+     "y": 224,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 13,
+     "text": "of their own choosing, and had them fight.",
+     "x": 0,
+     "y": 243,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 14,
+     "text": "For honor, to prove their strength,",
+     "x": 0,
+     "y": 263,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 15,
+     "text": "or simply to win.",
+     "x": 0,
+     "y": 282,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 16,
+     "text": "",
+     "x": 0,
+     "y": 301,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 17,
+     "text": "These girls who follow their owners into battle",
+     "x": 0,
+     "y": 320,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 18,
+     "text": "came to be known as the “Busou Shinki,” the Armed Princesses.",
+     "x": 0,
+     "y": 339,
+     "width": 512,
+     "height": 19,
+     "align": "c"
+    },
+    {
+     "n": 19,
+     "text": "Then came the year 2040.",
+     "x": 0,
+     "y": 380,
+     "width": 512,
+     "height": 24,
+     "align": "c"
+    },
+    {
+     "n": 20,
+     "text": "A breakthrough in virtual reality technology",
+     "x": 0,
+     "y": 404,
+     "width": 512,
+     "height": 24,
+     "align": "c"
+    },
+    {
+     "n": 21,
+     "text": "let people become one with their Shinki, virtually,",
+     "x": 0,
+     "y": 428,
+     "width": 512,
+     "height": 24,
+     "align": "c"
+    },
+    {
+     "n": 22,
+     "text": "and control them at will.",
+     "x": 0,
+     "y": 452,
+     "width": 512,
+     "height": 24,
+     "align": "c"
+    },
+    {
+     "n": 23,
+     "text": "This is the {r}“Shinki Ride System.”{/r}",
+     "x": 0,
+     "y": 476,
+     "width": 512,
+     "height": 24,
+     "align": "c"
+    }
+   ]
+  },
+  {
+   "id": "828087fd43",
+   "width": 512,
+   "height": 64,
+   "style": "w",
+   "labels": [
+    {
+     "n": 1,
+     "text": "Produced by",
+     "x": 0,
+     "y": 14,
+     "width": 512,
+     "height": 20,
+     "align": "c"
+    },
+    {
+     "n": 2,
+     "text": "Konami Digital Entertainment Co., Ltd.",
+     "x": 0,
+     "y": 34,
+     "width": 512,
+     "height": 20,
+     "align": "c"
+    }
+   ]
+  }
+ ]
+}

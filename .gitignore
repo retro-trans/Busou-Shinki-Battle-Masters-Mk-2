@@ -1,0 +1,26 @@
+# disc images, game data and anything that holds Japanese script text
+*.iso
+*.cso
+*.xdelta
+/incoming/
+/work/source/
+/work/output/
+/work/build/
+/work/vwf_target/
+/work/emulator/
+/work/shots/
+/work/playtests/
+/work/translation/en/raw/
+/work/translation/en/scripts/*.json
+/work/translation/en/tables/*.json
+!/work/translation/en/scripts/*.en.json
+!/work/translation/en/tables/*.en.json
+# pictures drawn over the game's artwork by tools/setup.py
+/work/translation/en/tex/
+/work/translation/en/tips/
+# local working notes
+/docs/NOTES_WIP.md
+*.pilot
+__pycache__/
+*.pyc
+*.log
