@@ -14,7 +14,7 @@ The parts that most need a player are listed under [Status](#status). A test on 
 
 ## Play it
 
-The latest release is **[v0.1.2](https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/tag/v0.1.2)**, the first public patch. All the text we found is in English, but only the early part
+The latest release is **[v0.8.0](https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/tag/v0.8.0)**, the first public patch. All the text we found is in English, but only the early part
 of the game has been played, so please expect some rough spots and report them.
 
 It covers:
@@ -33,7 +33,7 @@ your game image and choose **Latest**. To patch by hand, use Delta Patcher or xd
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PSP | Japan (NPJH50453) | Japanese ISO | [Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta](https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/download/v0.1.2/Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta) |
+| PSP | Japan (NPJH50453) | Japanese ISO | [Busou-Shinki-Battle-Masters-Mk-2-English-v0.8.0.xdelta](https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/download/v0.8.0/Busou-Shinki-Battle-Masters-Mk-2-English-v0.8.0.xdelta) |
 
 Your ISO must match these values:
 
@@ -45,7 +45,7 @@ Your ISO must match these values:
 
 With xdelta3 on the command line:
 
-    xdelta3 -d -s "Busou Shinki - Battle Masters Mk. 2 (Japan) [PSP].iso" Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta "Busou Shinki - Battle Masters Mk. 2 (English v0.1.2).iso"
+    xdelta3 -d -s "Busou Shinki - Battle Masters Mk. 2 (Japan) [PSP].iso" Busou-Shinki-Battle-Masters-Mk-2-English-v0.8.0.xdelta "Busou Shinki - Battle Masters Mk. 2 (English v0.8.0).iso"
 
 The result must have the SHA-1 `c6c7aa6663cc1e4fc3d2075505a5dddeb65b8318`.
 
@@ -79,7 +79,7 @@ python tools/verify.py     # checks the rebuilt files
 python tools/isochk.py     # compares every file of the image with the original
 ```
 
-Without any changes this rebuilds the exact 0.1.2 image above.
+Without any changes this rebuilds the exact 0.8.0 image above.
 
 ## What is here
 

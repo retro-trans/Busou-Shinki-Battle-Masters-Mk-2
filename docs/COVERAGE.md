@@ -1,4 +1,4 @@
-# Coverage of build 0.1.2
+# Coverage of build 0.8.0
 
 ## Translation (every record in the inventory)
 | Text | Records | Missing |
@@ -16,7 +16,7 @@ Kept on purpose: speech, opening movie, title logo, comments and developer names
 Review: accuracy pass on all dialogue; editorial and proofreading pass on all dialogue (batches s00-s31). Tables were read once by the translator, checked by tools and sampled in review; they had no separate editorial pass.
 
 ## Playtest (PPSSPP, muted; no real PSP)
-Played on 0.1.0 and 0.1.1. 0.1.2 holds the same text and got a short check: boot, load a save, menus, item panel.
+Played on 0.1.0 and 0.1.1. 0.8.0 holds the same text and got a short check: boot, load a save, menus, item panel.
 
 | Seen in this build line | State |
 |---|---|

@@ -43,7 +43,7 @@ python tools/insert.py             dry run: counts, missing texts, texts that do
 python tools/build.py              work/output/test.iso
 python tools/verify.py             structural check of the rebuilt scripts and bundles
 python tools/isochk.py             every file of the image compared with the source
-python tools/package.py 0.1.2      xdelta patch, applied once and compared
+python tools/package.py 0.8.0      xdelta patch, applied once and compared
 python tools/strip_jp.py           git-safe copies of the translation
 ```
 Pictures: `tools/labels.py` (menu labels, narration), `tools/tips.py` (loading tips), `tools/panels.py` (caution screen, staff roll).

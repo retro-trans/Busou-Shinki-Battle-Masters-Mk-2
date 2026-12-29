@@ -1,6 +1,7 @@
 # Changelog
 
-## 0.1.2 - 2026-12-29 (first public release)
+## 0.8.0 - 2026-12-29 (first public release)
+- Numbered 0.8.0 for the public release. It was first published for a short time as 0.1.2; the English image is identical.
 - No change to the text. Menu and table strings are now stored in a fixed order, so building from the same source always gives the same image.
 - `tools/setup.py` unpacks the game and draws the English pictures; `tools/compare.py` shows the Japanese beside the English.
 - Fixed the first build in a fresh copy of the project, which failed while compiling the compressor.
