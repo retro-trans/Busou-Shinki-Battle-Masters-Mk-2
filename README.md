@@ -14,11 +14,10 @@ The parts that most need a player are listed under [Status](#status). A test on 
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.2 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases) page. Until then you can
-[build it](#translate-it) from your own copy of the game.
+The latest release is **[v0.1.2](https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/tag/v0.1.2)**, the first public patch. All the text we found is in English, but only the early part
+of the game has been played, so please expect some rough spots and report them.
 
-Version 0.1.2 covers:
+It covers:
 
 - All story, event and battle dialogue: 18,197 pages, 948 choices and 31 popups.
 - 15,391 menu and table strings: gear, Rail Actions, Shinki, rivals, tournaments, news, tips, titles and messages.
@@ -29,9 +28,12 @@ The voices, the opening movie and the logo stay in Japanese.
 
 ### Apply
 
+Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), click **Refresh catalog**, choose **Automatic**, select
+your game image and choose **Latest**. To patch by hand, use Delta Patcher or xdelta3 with the file below.
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PSP | Japan (NPJH50453) | Japanese ISO | `Busou Shinki Battle Masters Mk 2 (English) v0.1.2.xdelta` (not published yet) |
+| PSP | Japan (NPJH50453) | Japanese ISO | [Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta](https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/download/v0.1.2/Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta) |
 
 Your ISO must match these values:
 
@@ -41,9 +43,9 @@ Your ISO must match these values:
 | SHA-1 | `28573dfb79a76d902c29576c585d9710861e21aa` |
 | MD5 | `3e0ba4287a2d3e909bfe6699b3fab686` |
 
-Use Delta Patcher, or xdelta3 on the command line:
+With xdelta3 on the command line:
 
-    xdelta3 -d -s "Busou Shinki - Battle Masters Mk. 2 (Japan) [PSP].iso" "Busou Shinki Battle Masters Mk 2 (English) v0.1.2.xdelta" "Busou Shinki Battle Masters Mk 2 (English).iso"
+    xdelta3 -d -s "Busou Shinki - Battle Masters Mk. 2 (Japan) [PSP].iso" Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta "Busou Shinki - Battle Masters Mk. 2 (English v0.1.2).iso"
 
 The result must have the SHA-1 `c6c7aa6663cc1e4fc3d2075505a5dddeb65b8318`.
 
